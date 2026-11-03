@@ -20,6 +20,24 @@
 const _postSolar = [
   {
     year: 2026,
+    month: 'Oct',
+    start: '9/30/2026',
+    end: '11/2/2026',
+    days: '33',
+    bill: '89.28',
+    usage_rcvd: 585,
+    usage_dlvd: 945,
+    production_rcvd: 3,
+    production_dlvd: 906,
+    usage: 1263,
+    price: '248.31',
+    saved: '159.03',
+    gasSaved: '134.61', // 735 mi / 22 mpg * $4.029 - $0 supercharging
+    supercharging: '0.00',
+    odometer: 12571,
+  },
+  {
+    year: 2026,
     month: 'Sep',
     start: '8/31/2026',
     end: '9/30/2026',
